@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://firos.online/sitemap.xml
